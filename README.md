@@ -40,7 +40,7 @@ todo.py
 进入项目目录：
 
 ```powershell
-cd "E:\vibe coding\Day 1：命令行任务管理器"
+cd "E:\vibe coding\Todo-CLI"
 ```
 
 运行程序：
